@@ -12,7 +12,7 @@
   {
     "name": "Rotterdam",
     "slug": "rotterdam",
-    "count": 70
+    "count": 71
   },
   {
     "name": "Apeldoorn",
@@ -20,14 +20,14 @@
     "count": 58
   },
   {
+    "name": "Helmond",
+    "slug": "helmond",
+    "count": 57
+  },
+  {
     "name": "Provincie Utrecht",
     "slug": "provincie-utrecht",
     "count": 55
-  },
-  {
-    "name": "Helmond",
-    "slug": "helmond",
-    "count": 54
   },
   {
     "name": "Nijmegen",
@@ -70,13 +70,13 @@
     "count": 43
   },
   {
-    "name": "Almelo",
-    "slug": "almelo",
-    "count": 42
-  },
-  {
     "name": "s-Hertogenbosch",
     "slug": "s-hertogenbosch",
+    "count": 43
+  },
+  {
+    "name": "Almelo",
+    "slug": "almelo",
     "count": 42
   },
   {
@@ -87,7 +87,7 @@
   {
     "name": "Hengelo",
     "slug": "hengelo",
-    "count": 30
+    "count": 33
   },
   {
     "name": "Provincie Gelderland",
@@ -125,6 +125,11 @@
     "count": 19
   },
   {
+    "name": "Maastricht",
+    "slug": "maastricht",
+    "count": 14
+  },
+  {
     "name": "Eindhoven",
     "slug": "eindhoven",
     "count": 13
@@ -132,11 +137,6 @@
   {
     "name": "Leidschendam-Voorburg",
     "slug": "leidschendam-voorburg",
-    "count": 13
-  },
-  {
-    "name": "Maastricht",
-    "slug": "maastricht",
     "count": 13
   },
   {
