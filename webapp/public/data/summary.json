@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-16T08:40:23.488744",
-  "total_traffic_lights": 1389,
+  "generated_at": "2026-11-23T09:53:25.983103",
+  "total_traffic_lights": 1388,
   "by_authority": {
     "Alkmaar": 1,
     "Almelo": 42,
     "Almere": 53,
     "Alphen aan den Rijn": 24,
-    "Amersfoort": 36,
+    "Amersfoort": 35,
     "Amstelveen": 21,
     "Apeldoorn": 58,
     "Arnhem": 6,
@@ -82,17 +82,17 @@
     "s-Hertogenbosch": 43
   },
   "by_tlc_organization": {
-    "": 113,
+    "": 110,
     "Ko Hartog": 12,
-    "Swarco": 453,
-    "Swarco - Peek Traffic": 341,
+    "Swarco": 454,
+    "Swarco - Peek Traffic": 342,
     "Vialis": 470
   },
   "priority_stats": {
-    "emergency": 1372,
-    "road_operator": 1351,
-    "public_transport": 538,
-    "logistics": 480,
+    "emergency": 1371,
+    "road_operator": 1350,
+    "public_transport": 537,
+    "logistics": 479,
     "agriculture": 14
   },
   "source": "UDAP (Urban Data Access Platform)",

@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-11-16T08:40:23.488744",
-    "total_traffic_lights": 1389,
+    "generated_at": "2026-11-23T09:53:25.983103",
+    "total_traffic_lights": 1388,
     "bounds": [
       3.585204,
       50.837619,
@@ -136,8 +136,8 @@
           "road_operator"
         ],
         "priority_count": 2,
-        "tlc_organization": "",
-        "its_organization": "",
+        "tlc_organization": "Vialis",
+        "its_organization": "Vialis",
         "ris_organization": "Vialis"
       }
     },
@@ -2060,9 +2060,9 @@
           "agriculture"
         ],
         "priority_count": 4,
-        "tlc_organization": "Vialis",
-        "its_organization": "Vialis",
-        "ris_organization": "Vialis"
+        "tlc_organization": "Swarco - Peek Traffic",
+        "its_organization": "Gemeente Rotterdam",
+        "ris_organization": "Swarco"
       }
     },
     {
@@ -6975,42 +6975,6 @@
           "road_operator"
         ],
         "priority_count": 2,
-        "tlc_organization": "Vialis",
-        "its_organization": "Vialis",
-        "ris_organization": "Vialis"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          5.403207,
-          52.188012
-        ]
-      },
-      "properties": {
-        "type": "traffic_light",
-        "id": "792701a4",
-        "name": "AMF-K0093",
-        "identifier": "792701a4",
-        "latitude": 52.188012,
-        "longitude": 5.403207,
-        "roadRegulatorId": 31015,
-        "roadRegulatorName": "Amersfoort",
-        "subjectTypeName": "iVRI",
-        "has_emergency": true,
-        "has_road_operator": true,
-        "has_public_transport": true,
-        "has_logistics": true,
-        "has_agriculture": false,
-        "priorities": [
-          "emergency",
-          "road_operator",
-          "public_transport",
-          "logistics"
-        ],
-        "priority_count": 4,
         "tlc_organization": "Vialis",
         "its_organization": "Vialis",
         "ris_organization": "Vialis"
@@ -16843,8 +16807,8 @@
           "road_operator"
         ],
         "priority_count": 2,
-        "tlc_organization": "",
-        "its_organization": "",
+        "tlc_organization": "Vialis",
+        "its_organization": "RHDHV",
         "ris_organization": "RHDHV"
       }
     },
@@ -16877,8 +16841,8 @@
           "road_operator"
         ],
         "priority_count": 2,
-        "tlc_organization": "",
-        "its_organization": "",
+        "tlc_organization": "Swarco",
+        "its_organization": "RHDHV",
         "ris_organization": "RHDHV"
       }
     },
