@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-11-23T09:53:25.983103",
-    "total_traffic_lights": 1388,
+    "generated_at": "2026-11-30T10:41:36.605604",
+    "total_traffic_lights": 1391,
     "bounds": [
       3.585204,
       50.837619,
@@ -6839,6 +6839,37 @@
           "logistics"
         ],
         "priority_count": 4,
+        "tlc_organization": "Vialis",
+        "its_organization": "Vialis",
+        "ris_organization": "Vialis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          5.355917,
+          52.150838
+        ]
+      },
+      "properties": {
+        "type": "traffic_light",
+        "id": "7927015e",
+        "name": "AMF-K0059",
+        "identifier": "7927015e",
+        "latitude": 52.150838,
+        "longitude": 5.355917,
+        "roadRegulatorId": 31015,
+        "roadRegulatorName": "Amersfoort",
+        "subjectTypeName": "iVRI",
+        "has_emergency": false,
+        "has_road_operator": false,
+        "has_public_transport": false,
+        "has_logistics": false,
+        "has_agriculture": false,
+        "priorities": [],
+        "priority_count": 0,
         "tlc_organization": "Vialis",
         "its_organization": "Vialis",
         "ris_organization": "Vialis"
@@ -15821,9 +15852,9 @@
           "logistics"
         ],
         "priority_count": 4,
-        "tlc_organization": "Swarco - Peek Traffic",
+        "tlc_organization": "Swarco",
         "its_organization": "Gemeente Rotterdam",
-        "ris_organization": "Swarco - Peek Traffic"
+        "ris_organization": "Swarco"
       }
     },
     {
@@ -16216,6 +16247,40 @@
         "identifier": "796f01b8",
         "latitude": 51.763339,
         "longitude": 4.634707,
+        "roadRegulatorId": 31087,
+        "roadRegulatorName": "Dordrecht",
+        "subjectTypeName": "iVRI",
+        "has_emergency": true,
+        "has_road_operator": true,
+        "has_public_transport": false,
+        "has_logistics": false,
+        "has_agriculture": false,
+        "priorities": [
+          "emergency",
+          "road_operator"
+        ],
+        "priority_count": 2,
+        "tlc_organization": "Swarco",
+        "its_organization": "Gemeente Rotterdam",
+        "ris_organization": "Swarco"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.674824,
+          51.808728
+        ]
+      },
+      "properties": {
+        "type": "traffic_light",
+        "id": "796f01c2",
+        "name": "B3",
+        "identifier": "796f01c2",
+        "latitude": 51.808728,
+        "longitude": 4.674824,
         "roadRegulatorId": 31087,
         "roadRegulatorName": "Dordrecht",
         "subjectTypeName": "iVRI",
@@ -20241,9 +20306,9 @@
           "logistics"
         ],
         "priority_count": 4,
-        "tlc_organization": "Swarco - Peek Traffic",
+        "tlc_organization": "Swarco",
         "its_organization": "Swarco - Peek Traffic",
-        "ris_organization": "Swarco - Peek Traffic"
+        "ris_organization": "Swarco"
       }
     },
     {
@@ -22692,7 +22757,7 @@
           "road_operator"
         ],
         "priority_count": 2,
-        "tlc_organization": "Swarco - Peek Traffic",
+        "tlc_organization": "Swarco",
         "its_organization": "Swarco - Peek Traffic",
         "ris_organization": "Swarco"
       }
@@ -22726,7 +22791,7 @@
           "road_operator"
         ],
         "priority_count": 2,
-        "tlc_organization": "Swarco - Peek Traffic",
+        "tlc_organization": "Swarco",
         "its_organization": "Swarco - Peek Traffic",
         "ris_organization": "Swarco"
       }
@@ -26153,7 +26218,7 @@
           "road_operator"
         ],
         "priority_count": 2,
-        "tlc_organization": "Swarco",
+        "tlc_organization": "Swarco - Peek Traffic",
         "its_organization": "Gemeente Rotterdam",
         "ris_organization": "Swarco"
       }
@@ -26292,7 +26357,7 @@
         "priority_count": 3,
         "tlc_organization": "Swarco - Peek Traffic",
         "its_organization": "Swarco - Peek Traffic",
-        "ris_organization": "Vialis"
+        "ris_organization": "Swarco - Peek Traffic"
       }
     },
     {
@@ -30174,6 +30239,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          4.5297,
+          51.94497
+        ]
+      },
+      "properties": {
+        "type": "traffic_light",
+        "id": "7a320708",
+        "name": "62100",
+        "identifier": "7a320708",
+        "latitude": 51.94497,
+        "longitude": 4.5297,
+        "roadRegulatorId": 31282,
+        "roadRegulatorName": "Rotterdam",
+        "subjectTypeName": "iVRI",
+        "has_emergency": true,
+        "has_road_operator": true,
+        "has_public_transport": false,
+        "has_logistics": false,
+        "has_agriculture": false,
+        "priorities": [
+          "emergency",
+          "road_operator"
+        ],
+        "priority_count": 2,
+        "tlc_organization": "Swarco",
+        "its_organization": "Gemeente Rotterdam",
+        "ris_organization": "Swarco"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           4.56334,
           51.93168
         ]
@@ -31744,8 +31843,8 @@
           "logistics"
         ],
         "priority_count": 3,
-        "tlc_organization": "",
-        "its_organization": "",
+        "tlc_organization": "Swarco - Peek Traffic",
+        "its_organization": "Gemeente Rotterdam",
         "ris_organization": "Swarco"
       }
     },
@@ -33511,40 +33610,6 @@
         "priority_count": 2,
         "tlc_organization": "Swarco - Peek Traffic",
         "its_organization": "Swarco - Peek Traffic",
-        "ris_organization": "Swarco - Peek Traffic"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          6.144282,
-          51.348337
-        ]
-      },
-      "properties": {
-        "type": "traffic_light",
-        "id": "7a680046",
-        "name": "4208",
-        "identifier": "7a680046",
-        "latitude": 51.348337,
-        "longitude": 6.144282,
-        "roadRegulatorId": 31336,
-        "roadRegulatorName": "Venlo",
-        "subjectTypeName": "iVRI",
-        "has_emergency": true,
-        "has_road_operator": true,
-        "has_public_transport": false,
-        "has_logistics": false,
-        "has_agriculture": false,
-        "priorities": [
-          "emergency",
-          "road_operator"
-        ],
-        "priority_count": 2,
-        "tlc_organization": "Swarco - Peek Traffic",
-        "its_organization": "RHDHV",
         "ris_organization": "Swarco - Peek Traffic"
       }
     },
@@ -36061,6 +36126,40 @@
         "tlc_organization": "Swarco",
         "its_organization": "Vialis",
         "ris_organization": "Vialis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.51715,
+          52.055176
+        ]
+      },
+      "properties": {
+        "type": "traffic_light",
+        "id": "7a9400be",
+        "name": "Z60",
+        "identifier": "7a9400be",
+        "latitude": 52.055176,
+        "longitude": 4.51715,
+        "roadRegulatorId": 31380,
+        "roadRegulatorName": "Zoetermeer",
+        "subjectTypeName": "iVRI",
+        "has_emergency": true,
+        "has_road_operator": true,
+        "has_public_transport": false,
+        "has_logistics": false,
+        "has_agriculture": false,
+        "priorities": [
+          "emergency",
+          "road_operator"
+        ],
+        "priority_count": 2,
+        "tlc_organization": "Swarco",
+        "its_organization": "Huijskes VRT",
+        "ris_organization": "Swarco"
       }
     },
     {
@@ -42235,8 +42334,8 @@
           "road_operator"
         ],
         "priority_count": 2,
-        "tlc_organization": "Swarco",
-        "its_organization": "RHDHV",
+        "tlc_organization": "",
+        "its_organization": "",
         "ris_organization": "RHDHV"
       }
     },
@@ -44477,8 +44576,8 @@
           "road_operator"
         ],
         "priority_count": 2,
-        "tlc_organization": "Swarco",
-        "its_organization": "RHDHV",
+        "tlc_organization": "",
+        "its_organization": "",
         "ris_organization": "RHDHV"
       }
     },

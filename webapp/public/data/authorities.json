@@ -5,13 +5,13 @@
     "count": 76
   },
   {
-    "name": "Provincie Noord-Brabant",
-    "slug": "provincie-noord-brabant",
-    "count": 71
-  },
-  {
     "name": "Rotterdam",
     "slug": "rotterdam",
+    "count": 72
+  },
+  {
+    "name": "Provincie Noord-Brabant",
+    "slug": "provincie-noord-brabant",
     "count": 71
   },
   {
@@ -82,7 +82,7 @@
   {
     "name": "Amersfoort",
     "slug": "amersfoort",
-    "count": 35
+    "count": 36
   },
   {
     "name": "Hengelo",
@@ -107,7 +107,7 @@
   {
     "name": "Venlo",
     "slug": "venlo",
-    "count": 23
+    "count": 22
   },
   {
     "name": "Amstelveen",
@@ -117,7 +117,7 @@
   {
     "name": "Dordrecht",
     "slug": "dordrecht",
-    "count": 19
+    "count": 20
   },
   {
     "name": "Rijswijk",
@@ -127,6 +127,11 @@
   {
     "name": "Maastricht",
     "slug": "maastricht",
+    "count": 14
+  },
+  {
+    "name": "Zoetermeer",
+    "slug": "zoetermeer",
     "count": 14
   },
   {
@@ -142,11 +147,6 @@
   {
     "name": "Provincie Zeeland",
     "slug": "provincie-zeeland",
-    "count": 13
-  },
-  {
-    "name": "Zoetermeer",
-    "slug": "zoetermeer",
     "count": 13
   },
   {
