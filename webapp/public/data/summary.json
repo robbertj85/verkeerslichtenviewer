@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T10:41:36.605604",
-  "total_traffic_lights": 1391,
+  "generated_at": "2026-12-07T10:36:04.677992",
+  "total_traffic_lights": 1395,
   "by_authority": {
     "Alkmaar": 1,
     "Almelo": 42,
@@ -22,7 +22,7 @@
     "Gouda": 4,
     "Groningen": 12,
     "Haarlem": 1,
-    "Haarlemmermeer": 7,
+    "Haarlemmermeer": 8,
     "Helmond": 57,
     "Hengelo": 33,
     "Hilversum": 6,
@@ -31,7 +31,7 @@
     "Leidschendam-Voorburg": 13,
     "Leusden": 3,
     "Maastricht": 14,
-    "Nieuwegein": 10,
+    "Nieuwegein": 11,
     "Nijmegen": 54,
     "Nissewaard": 10,
     "Oosterhout": 1,
@@ -66,7 +66,7 @@
     "Valkenswaard": 1,
     "Veenendaal": 2,
     "Veldhoven": 2,
-    "Velsen": 4,
+    "Velsen": 6,
     "Venlo": 22,
     "Vlaardingen": 8,
     "Vlissingen": 1,
@@ -84,13 +84,13 @@
   "by_tlc_organization": {
     "": 111,
     "Ko Hartog": 12,
-    "Swarco": 458,
-    "Swarco - Peek Traffic": 339,
-    "Vialis": 471
+    "Swarco": 459,
+    "Swarco - Peek Traffic": 341,
+    "Vialis": 472
   },
   "priority_stats": {
-    "emergency": 1373,
-    "road_operator": 1352,
+    "emergency": 1375,
+    "road_operator": 1354,
     "public_transport": 537,
     "logistics": 479,
     "agriculture": 14

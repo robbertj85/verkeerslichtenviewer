@@ -1,8 +1,8 @@
 {
   "type": "FeatureCollection",
   "metadata": {
-    "generated_at": "2026-11-30T10:41:36.605604",
-    "total_traffic_lights": 1391,
+    "generated_at": "2026-12-07T10:36:04.677992",
+    "total_traffic_lights": 1395,
     "bounds": [
       3.585204,
       50.837619,
@@ -17464,8 +17464,8 @@
           "public_transport"
         ],
         "priority_count": 3,
-        "tlc_organization": "",
-        "its_organization": "",
+        "tlc_organization": "Swarco - Peek Traffic",
+        "its_organization": "Swarco - Peek Traffic",
         "ris_organization": ""
       }
     },
@@ -19551,6 +19551,40 @@
         "identifier": "799b0046",
         "latitude": 52.338022,
         "longitude": 4.779294,
+        "roadRegulatorId": 31131,
+        "roadRegulatorName": "Haarlemmermeer",
+        "subjectTypeName": "iVRI",
+        "has_emergency": true,
+        "has_road_operator": true,
+        "has_public_transport": false,
+        "has_logistics": false,
+        "has_agriculture": false,
+        "priorities": [
+          "emergency",
+          "road_operator"
+        ],
+        "priority_count": 2,
+        "tlc_organization": "Vialis",
+        "its_organization": "Vialis",
+        "ris_organization": "Vialis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.594438,
+          52.288448
+        ]
+      },
+      "properties": {
+        "type": "traffic_light",
+        "id": "799b008c",
+        "name": "KP11",
+        "identifier": "799b008c",
+        "latitude": 52.288448,
+        "longitude": 4.594438,
         "roadRegulatorId": 31131,
         "roadRegulatorName": "Haarlemmermeer",
         "subjectTypeName": "iVRI",
@@ -25374,6 +25408,40 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          5.077465,
+          52.034792
+        ]
+      },
+      "properties": {
+        "type": "traffic_light",
+        "id": "79fc0078",
+        "name": "106",
+        "identifier": "79fc0078",
+        "latitude": 52.034792,
+        "longitude": 5.077465,
+        "roadRegulatorId": 31228,
+        "roadRegulatorName": "Nieuwegein",
+        "subjectTypeName": "iVRI",
+        "has_emergency": true,
+        "has_road_operator": true,
+        "has_public_transport": false,
+        "has_logistics": false,
+        "has_agriculture": false,
+        "priorities": [
+          "emergency",
+          "road_operator"
+        ],
+        "priority_count": 2,
+        "tlc_organization": "",
+        "its_organization": "",
+        "ris_organization": "Swarco"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           5.085343,
           52.047209
         ]
@@ -25432,8 +25500,8 @@
           "road_operator"
         ],
         "priority_count": 2,
-        "tlc_organization": "",
-        "its_organization": "",
+        "tlc_organization": "Swarco - Peek Traffic",
+        "its_organization": "Gemeente Rotterdam",
         "ris_organization": "Swarco"
       }
     },
@@ -33207,8 +33275,8 @@
         "has_agriculture": false,
         "priorities": [],
         "priority_count": 0,
-        "tlc_organization": "",
-        "its_organization": "",
+        "tlc_organization": "Swarco - Peek Traffic",
+        "its_organization": "RHDHV",
         "ris_organization": "RHDHV"
       }
     },
@@ -33405,8 +33473,39 @@
         "priorities": [],
         "priority_count": 0,
         "tlc_organization": "",
-        "its_organization": "",
-        "ris_organization": ""
+        "its_organization": "RHDHV",
+        "ris_organization": "RHDHV"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.650301,
+          52.458602
+        ]
+      },
+      "properties": {
+        "type": "traffic_light",
+        "id": "7a670032",
+        "name": "VSN004",
+        "identifier": "7a670032",
+        "latitude": 52.458602,
+        "longitude": 4.650301,
+        "roadRegulatorId": 31335,
+        "roadRegulatorName": "Velsen",
+        "subjectTypeName": "iVRI",
+        "has_emergency": false,
+        "has_road_operator": false,
+        "has_public_transport": false,
+        "has_logistics": false,
+        "has_agriculture": false,
+        "priorities": [],
+        "priority_count": 0,
+        "tlc_organization": "",
+        "its_organization": "RHDHV",
+        "ris_organization": "RHDHV"
       }
     },
     {
@@ -33436,6 +33535,37 @@
         "priorities": [],
         "priority_count": 0,
         "tlc_organization": "Vialis",
+        "its_organization": "RHDHV",
+        "ris_organization": "RHDHV"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          4.647201,
+          52.424522
+        ]
+      },
+      "properties": {
+        "type": "traffic_light",
+        "id": "7a67008c",
+        "name": "VSN014",
+        "identifier": "7a67008c",
+        "latitude": 52.424522,
+        "longitude": 4.647201,
+        "roadRegulatorId": 31335,
+        "roadRegulatorName": "Velsen",
+        "subjectTypeName": "iVRI",
+        "has_emergency": false,
+        "has_road_operator": false,
+        "has_public_transport": false,
+        "has_logistics": false,
+        "has_agriculture": false,
+        "priorities": [],
+        "priority_count": 0,
+        "tlc_organization": "",
         "its_organization": "RHDHV",
         "ris_organization": "RHDHV"
       }
@@ -35953,9 +36083,9 @@
           "public_transport"
         ],
         "priority_count": 3,
-        "tlc_organization": "Swarco - Peek Traffic",
+        "tlc_organization": "Swarco",
         "its_organization": "Vialis",
-        "ris_organization": "Swarco - Peek Traffic"
+        "ris_organization": "Swarco"
       }
     },
     {

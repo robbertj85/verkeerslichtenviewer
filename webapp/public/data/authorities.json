@@ -170,13 +170,13 @@
     "count": 11
   },
   {
-    "name": "Capelle aan den IJssel",
-    "slug": "capelle-aan-den-ijssel",
-    "count": 10
-  },
-  {
     "name": "Nieuwegein",
     "slug": "nieuwegein",
+    "count": 11
+  },
+  {
+    "name": "Capelle aan den IJssel",
+    "slug": "capelle-aan-den-ijssel",
     "count": 10
   },
   {
@@ -200,6 +200,11 @@
     "count": 9
   },
   {
+    "name": "Haarlemmermeer",
+    "slug": "haarlemmermeer",
+    "count": 8
+  },
+  {
     "name": "RWS West-Nederland Zuid District Noord",
     "slug": "rws-west-nederland-zuid-district-noord",
     "count": 8
@@ -210,11 +215,6 @@
     "count": 8
   },
   {
-    "name": "Haarlemmermeer",
-    "slug": "haarlemmermeer",
-    "count": 7
-  },
-  {
     "name": "Arnhem",
     "slug": "arnhem",
     "count": 6
@@ -222,6 +222,11 @@
   {
     "name": "Hilversum",
     "slug": "hilversum",
+    "count": 6
+  },
+  {
+    "name": "Velsen",
+    "slug": "velsen",
     "count": 6
   },
   {
@@ -252,11 +257,6 @@
   {
     "name": "Gouda",
     "slug": "gouda",
-    "count": 4
-  },
-  {
-    "name": "Velsen",
-    "slug": "velsen",
     "count": 4
   },
   {

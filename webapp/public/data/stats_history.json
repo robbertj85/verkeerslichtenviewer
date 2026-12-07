@@ -4,8 +4,8 @@
     "description": "Weekly statistics history for UDAP traffic lights",
     "source": "UDAP",
     "source_url": "https://map.udap.nl",
-    "last_updated": "2026-11-30T10:41:39.091413",
-    "total_weeks": 52
+    "last_updated": "2026-12-07T10:36:06.657436",
+    "total_weeks": 53
   },
   "weeks": [
     {
@@ -7101,6 +7101,146 @@
             "previous": 13,
             "current": 14,
             "change": 1
+          }
+        }
+      }
+    },
+    {
+      "week": "2026-W50",
+      "date": "2026-12-07",
+      "timestamp": "2026-12-07T10:36:06.657436",
+      "stats": {
+        "total": 1399,
+        "by_authority": {
+          "Provincie Zuid-Holland": 76,
+          "Rotterdam": 72,
+          "Provincie Noord-Brabant": 71,
+          "Apeldoorn": 58,
+          "Helmond": 57,
+          "Provincie Utrecht": 55,
+          "Nijmegen": 54,
+          "Almere": 53,
+          "Breda": 52,
+          "Deventer": 52,
+          "Tilburg": 51,
+          "Enschede": 50,
+          "Zwolle": 48,
+          "s-Hertogenbosch": 43,
+          "Delft": 43,
+          "Almelo": 42,
+          "Amersfoort": 36,
+          "Hengelo": 33,
+          "Provincie Gelderland": 29,
+          "Leeuwarden": 28,
+          "Alphen aan den Rijn": 24,
+          "Venlo": 22,
+          "Amstelveen": 21,
+          "Dordrecht": 20,
+          "Rijswijk": 19,
+          "Maastricht": 14,
+          "Zoetermeer": 14,
+          "Eindhoven": 13,
+          "Leidschendam-Voorburg": 13,
+          "Provincie Zeeland": 13,
+          "Groningen": 12,
+          "Zeist": 12,
+          "Provincie Overijssel": 12,
+          "Den Haag": 11,
+          "Nieuwegein": 11,
+          "Capelle aan den IJssel": 10,
+          "Nissewaard": 10,
+          "Wassenaar": 9,
+          "Provincie Limburg": 9,
+          "Port of Moerdijk": 9,
+          "Haarlemmermeer": 8,
+          "Vlaardingen": 8,
+          "RWS West-Nederland Zuid District Noord": 8,
+          "Arnhem": 6,
+          "Hilversum": 6,
+          "Velsen": 6,
+          "Emmen": 5,
+          "Soest": 5,
+          "Terneuzen": 5,
+          "Woerden": 5,
+          "Provincie Groningen": 5,
+          "Gouda": 4,
+          "Leiden": 3,
+          "Leusden": 3,
+          "Westland": 3,
+          "RWS Zee en Delta District Noord": 3,
+          "RWS Zuid-Nederland District Midden": 3,
+          "Pijnacker-Nootdorp": 2,
+          "Rheden": 2,
+          "Sliedrecht": 2,
+          "Utrecht": 2,
+          "Veenendaal": 2,
+          "Veldhoven": 2,
+          "Waalre": 2,
+          "Zaanstad": 2,
+          "Zutphen": 2,
+          "Provincie Drenthe": 2,
+          "RWS Zuid-Nederland District West": 2,
+          "Alkmaar": 1,
+          "Haarlem": 1,
+          "Oosterhout": 1,
+          "Schiedam": 1,
+          "Teylingen": 1,
+          "Utrechtse Heuvelrug": 1,
+          "Valkenswaard": 1,
+          "Vlissingen": 1,
+          "RWS Oost-Nederland District Noord": 1,
+          "RWS Oost-Nederland District Zuid": 1
+        },
+        "by_tlc_organization": {
+          "Vialis": 472,
+          "Swarco": 463,
+          "Swarco - Peek Traffic": 341,
+          "Onbekend": 111,
+          "Ko Hartog": 12
+        },
+        "by_its_organization": {
+          "Vialis": 446,
+          "Gemeente Rotterdam": 325,
+          "Swarco - Peek Traffic": 258,
+          "RHDHV": 190,
+          "Onbekend": 70,
+          "Provincie Noord-Holland": 53,
+          "Goudappel Coffeng": 35,
+          "Huijskes VRT": 22
+        },
+        "by_ris_organization": {
+          "Swarco": 503,
+          "Vialis": 494,
+          "Swarco - Peek Traffic": 241,
+          "RHDHV": 144,
+          "Onbekend": 17
+        },
+        "by_priority": {
+          "emergency": 1379,
+          "road_operator": 1358,
+          "public_transport": 537,
+          "logistics": 479,
+          "agriculture": 14
+        }
+      },
+      "changes": {
+        "total_change": 4,
+        "is_first_week": false,
+        "authority_changes": {
+          "Nieuwegein": {
+            "previous": 10,
+            "current": 11,
+            "change": 1
+          },
+          "Haarlemmermeer": {
+            "previous": 7,
+            "current": 8,
+            "change": 1
+          },
+          "Velsen": {
+            "previous": 4,
+            "current": 6,
+            "change": 2
           }
         }
       }
