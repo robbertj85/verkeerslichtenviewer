@@ -4,8 +4,8 @@
     "description": "Weekly statistics history for UDAP traffic lights",
     "source": "UDAP",
     "source_url": "https://map.udap.nl",
-    "last_updated": "2026-12-07T10:36:06.657436",
-    "total_weeks": 53
+    "last_updated": "2026-12-14T16:26:02.103292",
+    "total_weeks": 54
   },
   "weeks": [
     {
@@ -7241,6 +7241,434 @@
             "previous": 4,
             "current": 6,
             "change": 2
+          }
+        }
+      }
+    },
+    {
+      "week": "2026-W51",
+      "date": "2026-12-14",
+      "timestamp": "2026-12-14T16:26:02.103292",
+      "stats": {
+        "total": 1729,
+        "by_authority": {
+          "Unknown": 1729
+        },
+        "by_tlc_organization": {
+          "Onbekend": 1729
+        },
+        "by_its_organization": {
+          "Onbekend": 1729
+        },
+        "by_ris_organization": {
+          "Onbekend": 1729
+        },
+        "by_priority": {
+          "emergency": 0,
+          "road_operator": 0,
+          "public_transport": 0,
+          "logistics": 0,
+          "agriculture": 0
+        }
+      },
+      "changes": {
+        "total_change": 330,
+        "is_first_week": false,
+        "authority_changes": {
+          "Amersfoort": {
+            "previous": 36,
+            "current": 0,
+            "change": -36
+          },
+          "Emmen": {
+            "previous": 5,
+            "current": 0,
+            "change": -5
+          },
+          "Dordrecht": {
+            "previous": 20,
+            "current": 0,
+            "change": -20
+          },
+          "Westland": {
+            "previous": 3,
+            "current": 0,
+            "change": -3
+          },
+          "Zaanstad": {
+            "previous": 2,
+            "current": 0,
+            "change": -2
+          },
+          "Arnhem": {
+            "previous": 6,
+            "current": 0,
+            "change": -6
+          },
+          "RWS West-Nederland Zuid District Noord": {
+            "previous": 8,
+            "current": 0,
+            "change": -8
+          },
+          "Breda": {
+            "previous": 52,
+            "current": 0,
+            "change": -52
+          },
+          "Leiden": {
+            "previous": 3,
+            "current": 0,
+            "change": -3
+          },
+          "Alphen aan den Rijn": {
+            "previous": 24,
+            "current": 0,
+            "change": -24
+          },
+          "Venlo": {
+            "previous": 22,
+            "current": 0,
+            "change": -22
+          },
+          "Woerden": {
+            "previous": 5,
+            "current": 0,
+            "change": -5
+          },
+          "Provincie Drenthe": {
+            "previous": 2,
+            "current": 0,
+            "change": -2
+          },
+          "Capelle aan den IJssel": {
+            "previous": 10,
+            "current": 0,
+            "change": -10
+          },
+          "Helmond": {
+            "previous": 57,
+            "current": 0,
+            "change": -57
+          },
+          "Almelo": {
+            "previous": 42,
+            "current": 0,
+            "change": -42
+          },
+          "Provincie Limburg": {
+            "previous": 9,
+            "current": 0,
+            "change": -9
+          },
+          "Zwolle": {
+            "previous": 48,
+            "current": 0,
+            "change": -48
+          },
+          "Leeuwarden": {
+            "previous": 28,
+            "current": 0,
+            "change": -28
+          },
+          "Oosterhout": {
+            "previous": 1,
+            "current": 0,
+            "change": -1
+          },
+          "Terneuzen": {
+            "previous": 5,
+            "current": 0,
+            "change": -5
+          },
+          "Almere": {
+            "previous": 53,
+            "current": 0,
+            "change": -53
+          },
+          "Nieuwegein": {
+            "previous": 11,
+            "current": 0,
+            "change": -11
+          },
+          "Zutphen": {
+            "previous": 2,
+            "current": 0,
+            "change": -2
+          },
+          "Vlaardingen": {
+            "previous": 8,
+            "current": 0,
+            "change": -8
+          },
+          "Groningen": {
+            "previous": 12,
+            "current": 0,
+            "change": -12
+          },
+          "Rijswijk": {
+            "previous": 19,
+            "current": 0,
+            "change": -19
+          },
+          "Nijmegen": {
+            "previous": 54,
+            "current": 0,
+            "change": -54
+          },
+          "Provincie Zuid-Holland": {
+            "previous": 76,
+            "current": 0,
+            "change": -76
+          },
+          "Velsen": {
+            "previous": 6,
+            "current": 0,
+            "change": -6
+          },
+          "Leidschendam-Voorburg": {
+            "previous": 13,
+            "current": 0,
+            "change": -13
+          },
+          "Pijnacker-Nootdorp": {
+            "previous": 2,
+            "current": 0,
+            "change": -2
+          },
+          "Rheden": {
+            "previous": 2,
+            "current": 0,
+            "change": -2
+          },
+          "Deventer": {
+            "previous": 52,
+            "current": 0,
+            "change": -52
+          },
+          "Provincie Noord-Brabant": {
+            "previous": 71,
+            "current": 0,
+            "change": -71
+          },
+          "Gouda": {
+            "previous": 4,
+            "current": 0,
+            "change": -4
+          },
+          "Waalre": {
+            "previous": 2,
+            "current": 0,
+            "change": -2
+          },
+          "Eindhoven": {
+            "previous": 13,
+            "current": 0,
+            "change": -13
+          },
+          "Amstelveen": {
+            "previous": 21,
+            "current": 0,
+            "change": -21
+          },
+          "Vlissingen": {
+            "previous": 1,
+            "current": 0,
+            "change": -1
+          },
+          "Valkenswaard": {
+            "previous": 1,
+            "current": 0,
+            "change": -1
+          },
+          "RWS Zuid-Nederland District West": {
+            "previous": 2,
+            "current": 0,
+            "change": -2
+          },
+          "Soest": {
+            "previous": 5,
+            "current": 0,
+            "change": -5
+          },
+          "Den Haag": {
+            "previous": 11,
+            "current": 0,
+            "change": -11
+          },
+          "Veldhoven": {
+            "previous": 2,
+            "current": 0,
+            "change": -2
+          },
+          "Wassenaar": {
+            "previous": 9,
+            "current": 0,
+            "change": -9
+          },
+          "Provincie Overijssel": {
+            "previous": 12,
+            "current": 0,
+            "change": -12
+          },
+          "RWS Zee en Delta District Noord": {
+            "previous": 3,
+            "current": 0,
+            "change": -3
+          },
+          "Zeist": {
+            "previous": 12,
+            "current": 0,
+            "change": -12
+          },
+          "RWS Oost-Nederland District Noord": {
+            "previous": 1,
+            "current": 0,
+            "change": -1
+          },
+          "Enschede": {
+            "previous": 50,
+            "current": 0,
+            "change": -50
+          },
+          "Haarlem": {
+            "previous": 1,
+            "current": 0,
+            "change": -1
+          },
+          "Maastricht": {
+            "previous": 14,
+            "current": 0,
+            "change": -14
+          },
+          "Tilburg": {
+            "previous": 51,
+            "current": 0,
+            "change": -51
+          },
+          "Port of Moerdijk": {
+            "previous": 9,
+            "current": 0,
+            "change": -9
+          },
+          "Schiedam": {
+            "previous": 1,
+            "current": 0,
+            "change": -1
+          },
+          "Hengelo": {
+            "previous": 33,
+            "current": 0,
+            "change": -33
+          },
+          "Provincie Zeeland": {
+            "previous": 13,
+            "current": 0,
+            "change": -13
+          },
+          "RWS Oost-Nederland District Zuid": {
+            "previous": 1,
+            "current": 0,
+            "change": -1
+          },
+          "Leusden": {
+            "previous": 3,
+            "current": 0,
+            "change": -3
+          },
+          "Alkmaar": {
+            "previous": 1,
+            "current": 0,
+            "change": -1
+          },
+          "Veenendaal": {
+            "previous": 2,
+            "current": 0,
+            "change": -2
+          },
+          "Zoetermeer": {
+            "previous": 14,
+            "current": 0,
+            "change": -14
+          },
+          "Rotterdam": {
+            "previous": 72,
+            "current": 0,
+            "change": -72
+          },
+          "s-Hertogenbosch": {
+            "previous": 43,
+            "current": 0,
+            "change": -43
+          },
+          "Delft": {
+            "previous": 43,
+            "current": 0,
+            "change": -43
+          },
+          "Sliedrecht": {
+            "previous": 2,
+            "current": 0,
+            "change": -2
+          },
+          "Teylingen": {
+            "previous": 1,
+            "current": 0,
+            "change": -1
+          },
+          "Apeldoorn": {
+            "previous": 58,
+            "current": 0,
+            "change": -58
+          },
+          "Hilversum": {
+            "previous": 6,
+            "current": 0,
+            "change": -6
+          },
+          "Utrechtse Heuvelrug": {
+            "previous": 1,
+            "current": 0,
+            "change": -1
+          },
+          "Provincie Groningen": {
+            "previous": 5,
+            "current": 0,
+            "change": -5
+          },
+          "Haarlemmermeer": {
+            "previous": 8,
+            "current": 0,
+            "change": -8
+          },
+          "Utrecht": {
+            "previous": 2,
+            "current": 0,
+            "change": -2
+          },
+          "Nissewaard": {
+            "previous": 10,
+            "current": 0,
+            "change": -10
+          },
+          "Provincie Gelderland": {
+            "previous": 29,
+            "current": 0,
+            "change": -29
+          },
+          "Unknown": {
+            "previous": 0,
+            "current": 1729,
+            "change": 1729
+          },
+          "RWS Zuid-Nederland District Midden": {
+            "previous": 3,
+            "current": 0,
+            "change": -3
+          },
+          "Provincie Utrecht": {
+            "previous": 55,
+            "current": 0,
+            "change": -55
           }
         }
       }
