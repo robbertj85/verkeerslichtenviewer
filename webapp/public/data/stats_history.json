@@ -4,8 +4,8 @@
     "description": "Weekly statistics history for UDAP traffic lights",
     "source": "UDAP",
     "source_url": "https://map.udap.nl",
-    "last_updated": "2026-12-14T16:26:02.103292",
-    "total_weeks": 54
+    "last_updated": "2026-12-21T07:58:50.740157",
+    "total_weeks": 55
   },
   "weeks": [
     {
@@ -7669,6 +7669,44 @@
             "previous": 55,
             "current": 0,
             "change": -55
+          }
+        }
+      }
+    },
+    {
+      "week": "2026-W52",
+      "date": "2026-12-21",
+      "timestamp": "2026-12-21T07:58:50.740157",
+      "stats": {
+        "total": 1730,
+        "by_authority": {
+          "Unknown": 1730
+        },
+        "by_tlc_organization": {
+          "Onbekend": 1730
+        },
+        "by_its_organization": {
+          "Onbekend": 1730
+        },
+        "by_ris_organization": {
+          "Onbekend": 1730
+        },
+        "by_priority": {
+          "emergency": 0,
+          "road_operator": 0,
+          "public_transport": 0,
+          "logistics": 0,
+          "agriculture": 0
+        }
+      },
+      "changes": {
+        "total_change": 1,
+        "is_first_week": false,
+        "authority_changes": {
+          "Unknown": {
+            "previous": 1729,
+            "current": 1730,
+            "change": 1
           }
         }
       }
